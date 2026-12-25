@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 310" fill="none">
+<defs>
+ <radialGradient id="heart" cx=".32" cy=".19" r=".83">
+  <stop stop-color="#ff9293"/><stop offset=".36" stop-color="#ff4259"/><stop offset=".78" stop-color="#e41139"/><stop offset="1" stop-color="#aa0a32"/>
+ </radialGradient>
+ <linearGradient id="glass" x2=".92" y2=".45">
+  <stop stop-color="white"/><stop offset=".45" stop-color="#fff4f7"/><stop offset=".92" stop-color="#ffd7dc"/><stop offset="1" stop-color="white"/>
+ </linearGradient>
+ <linearGradient id="blood" x2=".3" y2="1">
+  <stop stop-color="#fe5262"/><stop offset="1" stop-color="#bf002a"/>
+ </linearGradient>
+ <filter id="shadow" x="-50%" y="-50%" width="200%" height="210%">
+  <feDropShadow dx="3" dy="10" stdDeviation="8" flood-color="#a40932" flood-opacity=".22"/>
+ </filter>
+ <g id="cell">
+  <ellipse cy="4" rx="29" ry="16" fill="#b70635"/>
+  <ellipse rx="29" ry="16" fill="url(#heart)"/>
+  <ellipse rx="17" ry="8" fill="url(#blood)" transform="rotate(180)"/>
+  <path d="M-23-5Q-16-13 4-13" stroke="#ffadb5" stroke-width="2" stroke-linecap="round"/>
+ </g>
+ <path id="plus" d="M-11 0H11M0-11V11" stroke-width="8" stroke-linecap="round"/>
+</defs>
+<circle cx="270" cy="160" r="140" fill="#ffced6" opacity=".54"/>
+<circle cx="270" cy="160" r="155" stroke="white" stroke-width="1.6" opacity=".8"/>
+<path d="M0 163h62l10-15 11 31 16-72 17 84 12-28h265l9-19 9 32 11-60 16 71 12-24h60" stroke="#ffabb9" stroke-width="2.5" stroke-linejoin="round"/>
+<use href="#plus" transform="translate(133 87) rotate(-12)" stroke="#fff"/>
+<use href="#plus" transform="translate(432 92) rotate(15) scale(.7)" stroke="#fa869b"/>
+<use href="#plus" transform="translate(114 247) scale(.65)" stroke="#ff8ca0"/>
+<use href="#cell" transform="translate(76 202) rotate(-35) scale(.76)"/>
+<use href="#cell" transform="translate(198 46) rotate(24) scale(.65)"/>
+<use href="#cell" transform="translate(446 222) rotate(33)"/>
+<g transform="translate(279 26) rotate(12 66 98)" filter="url(#shadow)">
+ <path d="M67 189v19c0 60 87 53 87 15 0-29-35-30-50-14s-24 51-86 51" stroke="#c72042" stroke-width="7"/>
+ <rect x="55" y="172" width="24" height="36" rx="5" fill="url(#glass)" stroke="#efa7b3"/>
+ <rect x="1" y="1" width="134" height="185" rx="21" fill="url(#glass)" stroke="#ffb7c2" stroke-width="2"/>
+ <rect x="48" y="10" width="40" height="9" rx="5" fill="#ffc4cf"/>
+ <rect x="10" y="28" width="116" height="145" rx="14" stroke="#ffbdc6" stroke-width="2"/>
+ <path d="M11 59C54 35 78 80 125 51v107q0 14-14 14H25q-14 0-14-14Z" fill="url(#blood)"/>
+ <path d="M19 42v107" stroke="white" opacity=".5" stroke-width="5" stroke-linecap="round"/>
+ <rect x="40" y="77" width="66" height="63" rx="9" fill="white"/>
+ <path d="M55 108h36m-18-18v36" stroke="#ed2447" stroke-width="13"/>
+ <path d="M115 75h10m-7 12h7m-10 12h10m-7 12h7m-10 12h10m-7 12h7" stroke="#ffbfc6" stroke-width="2"/>
+</g>
+<g filter="url(#shadow)" transform="rotate(-9 222 187)">
+ <path d="M222 270C200 258 116 203 116 149c0-53 67-75 106-32 39-43 106-21 106 32 0 54-84 109-106 121Z" fill="url(#heart)"/>
+ <path d="M136 139q7-24 35-26" stroke="#ffc2c4" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+ <path d="M143 175h40l12-21 18 51 20-77 17 60 10-13h42" stroke="#ad0b31" opacity=".32" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" transform="translate(1 4)"/>
+ <path d="M143 175h40l12-21 18 51 20-77 17 60 10-13h42" stroke="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
